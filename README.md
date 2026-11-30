@@ -284,7 +284,19 @@ The canonical list is `backend/helpers/sse.py`, exported to `frontend/src/genera
 | `error` / `timeout` / `limit_reached` / `cancelled` | Terminal states |
 | `heartbeat` / `reasoning` | Ignored by the UI |
 
----
+## Contributors
+
+Stych is developed and maintained through the collaborative
+efforts of the following contributors:
+
+- Alireza Behtash
+- Uday Maradana
+- Talib Mirza
+- Mauricio Martinez
+- Luke Bayas
+
+We welcome contributions from the open-source community to
+help advance Stych and its agentic AI capabilities.
 
 ## License
 
